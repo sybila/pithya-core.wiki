@@ -95,8 +95,8 @@ Example:
 			]},
 			{ name: "v2", range: { min: 0.6, max: 0.7 }, thresholds: [0.66, 0.67, 0.68, 0.69], equation: [
 				{ constant: 1.0, variableIndices: [1], parameterIndices: [0], evaluables: [
-					{ type: "hill", variableIndex: [0], theta: 1.0, n: 2.0, a: 0.67, b: 0.69 },
-					{ type: "sigmoid", variableIndex: [0], theta: 5.0, k: 1.2, a: 0.61, b: 0.65 }
+					{ type: "hill", variableIndex: 0, theta: 1.0, n: 2.0, a: 0.67, b: 0.69 },
+					{ type: "sigmoid", variableIndex: 0, theta: 5.0, k: 1.2, a: 0.61, b: 0.65 }
 				]}
 			]}
 		],
