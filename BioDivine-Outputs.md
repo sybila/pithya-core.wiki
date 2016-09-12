@@ -13,8 +13,8 @@ This page summarises the format of various tools inside the BioDivine framework.
     }
 
     Transition {
-    	from: Int 		// Index into the states array
-    	to: Int 		// Index into the states array
+    	from: Int, 		// Index into the states array
+    	to: Int, 		// Index into the states array
     	params: Int 	// Index into the params array
     }
 
@@ -27,9 +27,9 @@ This page summarises the format of various tools inside the BioDivine framework.
     Result {
     	//Note: we might change the String into a json later so that it's 
     	//easier to manipulate
-    	formula: String		// String representation of verified formula 
+    	formula: String,		// String representation of verified formula 
     	data: [{
-    		state: Int 		// Index into the states array
+    		state: Int, 		// Index into the states array
     		param: Int 		// Index into the params array
     	}]
     }
@@ -45,5 +45,9 @@ This page summarises the format of various tools inside the BioDivine framework.
     }
 
     SmtSet : ParameterSet {
-    	type: "smt"
+    	type: "smt",
+        rectangles: [{
+            rect: [[Double]],    // A _p_-dimensional array of pairs of Double.
+            ratio: [[Double]]    // A (_p_*(_p_-1)/2)
+        }]
     }
