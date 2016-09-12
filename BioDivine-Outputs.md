@@ -47,10 +47,11 @@ This page summarises the format of various tools inside the BioDivine framework.
     SmtSet : ParameterSet {
     	type: "smt",
         rectangles: [{
-            rect: [[Double]],    // A p-dimensional array of pairs of Double.
-            // A (p*(p-1)/2)-dimensional array of pairs of Double representing 
-            // ratios of each combination of p-parameters with format:
-            // [d_1,d_2],...,[d_1,d_p],[d_2,d_3],...,[d_(p-1),d_p].
+            rect: [[Double]],    // A p-element array of pairs of Double, where p is number of parameters.
+            // A (p*(p-1)/2)-element array of pairs of Double representing 
+            // ratios of each combination of p parameters with format:
+            // [d_1,d_2],...,[d_1,d_p],[d_2,d_3],...,[d_(p-1),d_p]
+            // where each d_x is of type Double.
             ratio: [[Double]]
         }]
     }
