@@ -8,11 +8,8 @@ This page summarises the format of various tools inside the BioDivine framework.
 
     State {
     	id: Int, 	// The state indentifier (deterministic)
-    	bounds: {
-    		variable: String,
-    		from: Double,
-    		to: Double
-    	}
+        // Array of two-element arrays, each of those representing a bound for some variable
+    	bounds: [[Double]] 
     }
 
     Transition {
@@ -41,7 +38,10 @@ This page summarises the format of various tools inside the BioDivine framework.
 
     RectangularSet : ParameterSet {
     	type: "rectangular",
-    	rectangles: [[Double]]	// Two dimensional array where each inner array represents a rectangle
+        // Two dimensional array where each inner array represents a rectangle.
+        // Each rectangle is represented by an array of two-element arrays
+        // Each of those representing bounds for a specific parameter.
+    	rectangles: [[[Double]]]	
     }
 
     SmtSet : ParameterSet {
