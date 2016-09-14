@@ -2,6 +2,7 @@ This page summarises the format of various tools inside the BioDivine framework.
 
     StateSpace {
         variables: [String],     // Array of variables names
+        thresholds: [[Double]]   // Array where each element is an array of thresholds for particular variable
         states: [State],
         params: [ParameterSet],
         transitions: [Transition]
@@ -21,6 +22,7 @@ This page summarises the format of various tools inside the BioDivine framework.
 
     ResultSet {
         variables: [String],     // Array of variables names
+        thresholds: [[Double]]   // Array where each element is an array of thresholds for particular variable
     	states: [State],
     	params: [ParameterSet],
     	results: [Result]
