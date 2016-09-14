@@ -1,6 +1,7 @@
 This page summarises the format of various tools inside the BioDivine framework.
 
     StateSpace {
+        variables: [String],     // Array of variables names
         states: [State],
         params: [ParameterSet],
         transitions: [Transition]
@@ -19,6 +20,7 @@ This page summarises the format of various tools inside the BioDivine framework.
     }
 
     ResultSet {
+        variables: [String],     // Array of variables names
     	states: [State],
     	params: [ParameterSet],
     	results: [Result]
@@ -38,6 +40,7 @@ This page summarises the format of various tools inside the BioDivine framework.
 
     RectangularSet : ParameterSet {
     	type: "rectangular",
+        names: [String],     // Array of parameters names
         // Two dimensional array where each inner array represents a rectangle.
         // Each rectangle is represented by an array of two-element arrays
         // Each of those representing bounds for a specific parameter.
@@ -46,6 +49,7 @@ This page summarises the format of various tools inside the BioDivine framework.
 
     SmtSet : ParameterSet {
     	type: "smt",
+        names: [String],     // Array of parameters names
         rectangles: [{
             rect: [[Double]],    // A p-element array of pairs of Double, where p is number of parameters.
             // A (p*(p-1)/2)-element array of pairs of Double representing 
