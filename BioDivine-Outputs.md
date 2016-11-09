@@ -57,6 +57,7 @@ This page summarises the format of various tools inside the BioDivine framework.
             // ratios of each combination of p parameters with format:
             // [d_1,d_2],...,[d_1,d_p],[d_2,d_3],...,[d_(p-1),d_p]
             // where each d_x is of type Double.
-            ratio: [[Double]]
+            ratio: [[Double]],
+            formula: String       // SMT Lib 2 string
         }]
     }
