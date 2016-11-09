@@ -22,9 +22,11 @@ This page summarises the format of various tools inside the BioDivine framework.
 
     ResultSet {
         variables: [String],     // Array of variables names
-        thresholds: [[Double]]   // Array where each element is an array of thresholds for particular variable
+        parameters: [String],
+        thresholds: [[Double]],   // Array where each element is an array of thresholds for particular variable
     	states: [State],
-    	params: [ParameterSet],
+    	type: "rectangular"/"smt",
+    	parameter_values: [ParameterSet],
     	results: [Result]
     }
 
@@ -40,9 +42,8 @@ This page summarises the format of various tools inside the BioDivine framework.
 
     //ParameterSet can have several types:
 
+    RectangularSet = [[[Double]]]
     RectangularSet : ParameterSet {
-    	type: "rectangular",
-        names: [String],     // Array of parameters names
         // Two dimensional array where each inner array represents a rectangle.
         // Each rectangle is represented by an array of two-element arrays
         // Each of those representing bounds for a specific parameter.
@@ -50,8 +51,6 @@ This page summarises the format of various tools inside the BioDivine framework.
     }
 
     SmtSet : ParameterSet {
-    	type: "smt",
-        names: [String],     // Array of parameters names
         rectangles: [{
             rect: [[Double]],    // A p-element array of pairs of Double, where p is number of parameters.
             // A (p*(p-1)/2)-element array of pairs of Double representing 
