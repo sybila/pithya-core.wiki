@@ -27,6 +27,7 @@ This page summarises the format of various tools inside the BioDivine framework.
     	states: [State],
     	type: "rectangular"/"smt",
     	parameter_values: [ParameterSet],
+        parameter_bounds: [[Double]],   // Array where each element is an array of two bounds for particular parameter
     	results: [Result]
     }
 
